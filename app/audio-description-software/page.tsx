@@ -27,7 +27,7 @@ export default function SoftwareGuide() {
       <div className="delivery-intro"><span className="eyebrow">PRODUCT GUIDE</span><h1>Audio description software.<br/><span>From the first cue to delivery.</span></h1><p>Find out how Narracue supports preparation, writing, narration and review — while keeping the creative decisions with the audio describer.</p></div>
       <figure className="delivery-picture"><img src="/images/workspace.webp" width="1600" height="1000" alt="Narracue with a film preview, editable description blocks and a script editor in one desktop workspace." loading="lazy"/><figcaption>The Narracue workspace</figcaption></figure>
       {answers.map(([question, answer]) => <section className="delivery-section" key={question}><h2>{question}</h2><div><p>{answer}</p>{question.startsWith('What can I deliver') && <a className="text-link" href="/export-delivery">See audio formats, loudness settings and script exports →</a>}</div></section>)}
-      <div className="delivery-cta"><p>Explore the <a className="text-link" href="/#features">seven core features</a>. Narracue is coming soon for Windows and Mac.</p><PlatformDownloads/></div>
+      <div className="delivery-cta"><p>Explore the <a className="text-link" href="/#workspace">workspace</a>. Narracue is coming soon for Windows and Mac.</p><PlatformDownloads/></div>
     </main>
     <footer className="site-footer wrap"><a className="wordmark" href="/">narracue.</a><span>Ausland Teknologi · Norway</span></footer>
   </>;

@@ -1,6 +1,5 @@
 import SiteHeader from './site-header';
 import HeroPlayer from './hero-player';
-import FeatureGallery from './feature-gallery';
 import PlatformDownloads from './platform-downloads';
 import ProductTour from './product-tour';
 
@@ -22,7 +21,7 @@ return <>
 <HeroPlayer src="/media/the-harbour.mp4"/>
 </div>
 </section>
-<FeatureGallery/><section className="workspace-section wrap" id="workspace"><div className="section-label"><span>01 / THE WORKSPACE</span><span>FROM PICTURE TO FINISHED TRACK</span></div><div className="section-heading"><h2>Stay with the story.<br/><span>Keep everything in reach.</span></h2><p>Picture, script and timeline belong together. Move from finding a pause to shaping the description, without losing sight of the scene.</p></div><ProductTour/></section>
+<section className="workspace-section wrap" id="workspace"><div className="section-label"><span>01 / THE WORKSPACE</span><span>FROM PICTURE TO FINISHED TRACK</span></div><div className="section-heading"><h2>Stay with the story.<br/><span>Keep everything in reach.</span></h2><p>Picture, script and timeline belong together. Move from finding a pause to shaping the description, without losing sight of the scene.</p></div><ProductTour/></section>
 
 
 <section className="approach" id="approach"><div className="wrap">
